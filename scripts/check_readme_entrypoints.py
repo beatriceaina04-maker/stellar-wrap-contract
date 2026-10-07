@@ -15,6 +15,8 @@ import pathlib
 import re
 import sys
 
+import utils.transport
+import utils.session
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 LIB_PATH = ROOT / "src" / "lib.rs"
 README_PATH = ROOT / "README.md"
